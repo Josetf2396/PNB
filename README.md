@@ -18,6 +18,10 @@ npm run dev
 | `npm run preview` | Serves the built site |
 | `npm run lint` | Checks the code for mistakes |
 
+## Publish it
+
+Every push to `main` builds the site and publishes it to https://josetf2396.github.io/PNB/ (see `.github/workflows/pages.yml`). This needs a one-time setting: Settings > Pages > Source > GitHub Actions.
+
 ## Where things are
 
 - `src/App.tsx`: the page and its placeholder text
